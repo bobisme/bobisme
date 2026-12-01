@@ -164,7 +164,7 @@ These projects are meant to work together. Some handle how agents communicate, s
 <table>
   <tr>
     <td width="300" valign="top">
-      <a href="https://github.com/bobisme/continuum"><img src="images/continuum-embed.webp" alt="Branching paths converge on a luminous vault" width="280" /></a>
+      <a href="https://github.com/bobisme/continuum"><img src="images/continuum-embed.webp" alt="A cloaked examiner raises evidence where three stone paths meet beneath an arch" width="280" /></a>
     </td>
     <td valign="top">
       <a href="https://github.com/bobisme/continuum"><strong>continuum</strong></a><br/>
