@@ -102,6 +102,79 @@ These projects are meant to work together. Some handle how agents communicate, s
 
 ## Other tools
 
+<table>
+  <tr>
+    <td width="300" valign="top">
+      <a href="https://github.com/bobisme/playpen"><img src="images/playpen-embed.webp" alt="A cloaked figure completes a circle of salt" width="280" /></a>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/bobisme/playpen"><strong>playpen</strong></a><br/>
+      Runs a command and its children behind an outbound network firewall, with optional Hallpass authorization.
+    </td>
+  </tr>
+  <tr>
+    <td width="300" valign="top">
+      <a href="https://github.com/bobisme/hallpass"><img src="images/hallpass-embed.webp" alt="Two cloaked figures exchange a pass near a stone bridge" width="280" /></a>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/bobisme/hallpass"><strong>hallpass</strong></a><br/>
+      Checks approved destinations, time windows, and shared budgets for authorized network tests.
+    </td>
+  </tr>
+  <tr>
+    <td width="300" valign="top">
+      <a href="https://github.com/bobisme/scourge"><img src="images/scourge-embed.webp" alt="A three-lashed whip rests on a wooden table" width="280" /></a>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/bobisme/scourge"><strong>scourge</strong></a><br/>
+      Verifies security leads with independently gathered evidence and controls. An early walking skeleton, not yet a release.
+    </td>
+  </tr>
+  <tr>
+    <td width="300" valign="top">
+      <a href="https://github.com/bobisme/investigation"><img src="images/investigation-embed.webp" alt="An investigator matches fragments of carved stone" width="280" /></a>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/bobisme/investigation"><strong>investigation</strong></a><br/>
+      An offline workbench for tracing claims to evidence, weighing explanations, and handing investigations off.
+    </td>
+  </tr>
+  <tr>
+    <td width="300" valign="top">
+      <a href="https://github.com/bobisme/continuum"><img src="images/continuum-embed.webp" alt="Branching paths converge on a luminous vault" width="280" /></a>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/bobisme/continuum"><strong>continuum</strong></a><br/>
+      A pre-release verification workbench for concurrent and distributed Rust, connecting models, simulation, and proof.
+    </td>
+  </tr>
+  <tr>
+    <td width="300" valign="top">
+      <a href="https://github.com/bobisme/sippycup"><img src="images/sippycup-embed.webp" alt="An ornate goblet with a call ladder etched into it" width="280" /></a>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/bobisme/sippycup"><strong>sippycup</strong></a><br/>
+      A containerized toolbox for authorized SIP and RTP voice-system assessment.
+    </td>
+  </tr>
+  <tr>
+    <td width="300" valign="top">
+      <a href="https://github.com/bobisme/interloper"><img src="images/interloper-embed.webp" alt="A hooded courier retrieves a letter from a pigeonhole" width="280" /></a>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/bobisme/interloper"><strong>interloper</strong></a><br/>
+      Disposable email providers behind one CLI and HTTP API for scripts and agents.
+    </td>
+  </tr>
+</table>
+
+- [agentbus](https://github.com/bobisme/agentbus) &mdash; Observes coding agents across tools and publishes their activity and state. [zellij-herd](https://github.com/bobisme/zellij-herd) brings that view into Zellij.
+- [console](https://github.com/bobisme/console) &mdash; A deterministic fantasy console for phones and agent-built games, with self-contained HTML exports.
+- [paintop](https://github.com/bobisme/paintop) &mdash; A runtime for deterministic visual edits with machine-checkable evidence.
+- [skills](https://github.com/bobisme/skills) &mdash; Reusable agent skills for code understanding, review, planning, performance, and more.
+- [tv](https://github.com/bobisme/tv) &mdash; A keyboard-driven native viewer for Typst and Markdown.
+- [git-reckon](https://github.com/bobisme/git-reckon) &mdash; Git activity statistics across repositories.
+- [mess](https://github.com/bobisme/mess) &mdash; An embedded Rust event store, under heavy development.
 - [marketing-may](https://github.com/bobisme/marketing-may) &mdash; Empirical marketing skill.
 - [kb](https://github.com/bobisme/kb) &mdash; Knowledge base compiler.
 - [msh](https://github.com/bobisme/msh) &mdash; Viewer, renderer, toolkit for meshes.
