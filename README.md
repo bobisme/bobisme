@@ -89,6 +89,11 @@ These projects are meant to work together. Some handle how agents communicate, s
       The orchestration layer for multi-agent workflows. It bootstraps projects, syncs workflow docs and companion tool config, validates setup, and runs the dev, worker, and reviewer loops that turn the rest of the toolchain into a coherent system.
     </td>
   </tr>
+</table>
+
+## Security Tools
+
+<table>
   <tr>
     <td width="300" valign="top">
       <a href="https://wardsecurity.io"><img src="images/ward-embed.jpg" alt="ward" width="280" /></a>
@@ -98,11 +103,24 @@ These projects are meant to work together. Some handle how agents communicate, s
       Verifiable security review with deterministic evidence, calibrated risk, and signed provenance. This is the security layer in the stack: the goal is not just to flag issues, but to make security judgments inspectable, replayable, and trustworthy enough for autonomous workflows.
     </td>
   </tr>
-</table>
-
-## Other tools
-
-<table>
+  <tr>
+    <td width="300" valign="top">
+      <a href="https://github.com/bobisme/scourge"><img src="images/scourge-embed.webp" alt="A three-lashed whip rests on a wooden table" width="280" /></a>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/bobisme/scourge"><strong>scourge</strong></a><br/>
+      Verifies security leads with independently gathered evidence and controls. An early walking skeleton, not yet a release.
+    </td>
+  </tr>
+  <tr>
+    <td width="300" valign="top">
+      <a href="https://github.com/bobisme/teapot"><img src="images/teapot-embed.webp" alt="A cloaked figure catches a stream from a giant teapot" width="280" /></a>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/bobisme/teapot"><strong>teapot</strong></a><br/>
+      A pre-release terminal intercepting proxy for inspecting, modifying, and replaying HTTP traffic during web security testing.
+    </td>
+  </tr>
   <tr>
     <td width="300" valign="top">
       <a href="https://github.com/bobisme/playpen"><img src="images/playpen-embed.webp" alt="A cloaked figure completes a circle of salt" width="280" /></a>
@@ -123,15 +141,6 @@ These projects are meant to work together. Some handle how agents communicate, s
   </tr>
   <tr>
     <td width="300" valign="top">
-      <a href="https://github.com/bobisme/scourge"><img src="images/scourge-embed.webp" alt="A three-lashed whip rests on a wooden table" width="280" /></a>
-    </td>
-    <td valign="top">
-      <a href="https://github.com/bobisme/scourge"><strong>scourge</strong></a><br/>
-      Verifies security leads with independently gathered evidence and controls. An early walking skeleton, not yet a release.
-    </td>
-  </tr>
-  <tr>
-    <td width="300" valign="top">
       <a href="https://github.com/bobisme/investigation"><img src="images/investigation-embed.webp" alt="An investigator matches fragments of carved stone" width="280" /></a>
     </td>
     <td valign="top">
@@ -141,20 +150,25 @@ These projects are meant to work together. Some handle how agents communicate, s
   </tr>
   <tr>
     <td width="300" valign="top">
-      <a href="https://github.com/bobisme/continuum"><img src="images/continuum-embed.webp" alt="Branching paths converge on a luminous vault" width="280" /></a>
-    </td>
-    <td valign="top">
-      <a href="https://github.com/bobisme/continuum"><strong>continuum</strong></a><br/>
-      A pre-release verification workbench for concurrent and distributed Rust, connecting models, simulation, and proof.
-    </td>
-  </tr>
-  <tr>
-    <td width="300" valign="top">
       <a href="https://github.com/bobisme/sippycup"><img src="images/sippycup-embed.webp" alt="An ornate goblet with a call ladder etched into it" width="280" /></a>
     </td>
     <td valign="top">
       <a href="https://github.com/bobisme/sippycup"><strong>sippycup</strong></a><br/>
       A containerized toolbox for authorized SIP and RTP voice-system assessment.
+    </td>
+  </tr>
+</table>
+
+## Other tools
+
+<table>
+  <tr>
+    <td width="300" valign="top">
+      <a href="https://github.com/bobisme/continuum"><img src="images/continuum-embed.webp" alt="Branching paths converge on a luminous vault" width="280" /></a>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/bobisme/continuum"><strong>continuum</strong></a><br/>
+      A pre-release verification workbench for concurrent and distributed Rust, connecting models, simulation, and proof.
     </td>
   </tr>
   <tr>
