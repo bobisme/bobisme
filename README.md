@@ -2,11 +2,13 @@
 
 # Bob
 
-**Security Engineer** · **Autonomous Development Engineer**
+**Software Engineer, Security & Autonomous Development**
 
 _Building tools for the next chapter of software engineering._
 
 Email **bob@standardinput<!--.example-->.co** to work with me.
+
+Check out [bob.cx](https://bob.cx) to see what I'm working on.
 
 </div>
 
