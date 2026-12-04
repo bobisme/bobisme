@@ -196,6 +196,10 @@ These projects are meant to work together. Some handle how agents communicate, s
 - [msh](https://github.com/bobisme/msh) &mdash; Viewer, renderer, toolkit for meshes.
 - [reckon](https://github.com/bobisme/reckon) &mdash; Monthly multi-source AI usage tracker.
 
+## Features
+
+- [AI-driven hyper-optimization of 2026 Advent of Code](https://bob.cx/ai-aoc/)
+
 ## Hand-written coding challenges
 
 - [Advent of Code Solutions](https://github.com/bobisme/aoc)
